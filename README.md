@@ -22,7 +22,7 @@ const bruno = {
   agora: "Engenheiro QA @ Media4all",
   stack: ["Playwright", "TypeScript", "Java", "Cypress", "Selenium"],
   foco: ["E2E", "API", "observabilidade de testes", "IA aplicada a QA"],
-  estudando: "Ciência da Computação, 6º período @ UNIPÊ",
+  estudando: "Ciência da Computação, 7º período @ UNIPÊ",
   lema: "medir antes de afirmar",
 };
 ```
