@@ -19,7 +19,7 @@ Minha regra de trabalho é **medir antes de afirmar**. Antes de escrever um test
 ```ts
 const bruno = {
   cargo: "QA Engineer | SDET",
-  agora: "Engenheiro QA @ Media4all",
+  agora: "Engenheiro QA",
   stack: ["Playwright", "TypeScript", "Java", "Cypress", "Selenium"],
   foco: ["E2E", "API", "observabilidade de testes", "IA aplicada a QA"],
   estudando: "Ciência da Computação, 7º período @ UNIPÊ",
